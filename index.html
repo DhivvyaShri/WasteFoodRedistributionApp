@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Waste Food Redistribution System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    🌍 Waste Food Redistribution System
+  </header>
+
+  <main>
+    <section class="add-donation">
+      <h3>➕ Add New Donation</h3>
+
+      <form id="donationForm">
+        <label for="donorId">Donor ID:</label>
+        <input type="text" id="donorId" required>
+
+        <label for="receiverId">Receiver ID:</label>
+        <input type="text" id="receiverId" required>
+
+        <label for="foodItem">Food Item:</label>
+        <input type="text" id="foodItem" required>
+
+        <label for="quantity">Quantity:</label>
+        <input type="text" id="quantity" required>
+
+        <button type="submit">Add Donation</button>
+        <div id="message"></div>
+      </form>
+    </section>
+
+    <section class="donation-list">
+      <h3>📋 List of Donations</h3>
+      <table id="donationTable">
+        <thead>
+          <tr>
+            <th>Donor ID</th>
+            <th>Receiver ID</th>
+            <th>Food Item</th>
+            <th>Quantity</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Data appears here dynamically -->
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Waste Food Redistribution | SDG 2: Zero Hunger 🌱
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
